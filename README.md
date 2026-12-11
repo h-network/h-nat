@@ -1,3 +1,8 @@
+End-of-Life Notice: Upstream NVIDIA/NeMo-Agent-Toolkit was archived on Dec 10, 2026. This plugin is archived accordingly. See h-mesh https://github.com/h-network/h-mesh, h-agent https://github.com/h-network/h-agent, and h-ramp https://github.com/h-network/h-ramp for the active vendor-neutral stack.
+
+
+
+
 <div align="center">
 
 <img src="assets/banner.png" alt="H-NAT // autonomy you can verify // h-network" width="644">
